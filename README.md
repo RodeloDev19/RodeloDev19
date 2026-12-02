@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=900&lines=FRONTEND+%2B+BACKEND+%2B+DEVOPS;AXOMATIC+CEO;LOVE+THE+GRIND" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=900&lines=FRONTEND+%2B+BACKEND+%2B+DEVOPS;LOVE+THE+GRIND" />
 </p>
 
 <!--
@@ -26,9 +26,6 @@
   <a href="https://www.linkedin.com/in/angel-ochoa-75a8bb26a/">
     <img src="https://img.shields.io/badge/LinkedIn-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://axomatic.com.mx/">
-    <img src="https://img.shields.io/badge/🌐%20Axomatic-0F172A?style=for-the-badge" />
-  </a>
 </p>
 
 ---
@@ -45,7 +42,6 @@ I build web products with a strong focus on clean interfaces, maintainable code,
 * I work with frontend, backend, databases, and server deployment.
 * I like turning business ideas into functional, polished digital products.
 * I care about UX/UI, performance, SEO, architecture, and automation.
-* Currently building web solutions through ***AXOMATIC***.
 
 <br />
 
@@ -67,7 +63,7 @@ I build web products with a strong focus on clean interfaces, maintainable code,
 
 <div align="center">
 
-## 🌐 Featured Work
+## Portfolio
 
 </div>
 
@@ -75,19 +71,8 @@ I build web products with a strong focus on clean interfaces, maintainable code,
   <br />
 
   <a href="https://axomatic.com.mx/" target="_blank">
-    <img src="https://img.shields.io/badge/Visit%20Website-axomatic.com.mx-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111827" />
+    <img src="https://img.shields.io/badge/Visit%20Website-axomatic.com.mx-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111827" alt="Axomatic website" />
   </a>
-
-  <!--
-  <a href="https://axomatic.com.mx/" target="_blank">
-    <img src="https://img.shields.io/badge/AXOMATIC-020617?style=for-the-badge&logo=rocket&logoColor=38BDF8&labelColor=0F172A" />
-  </a>
-  -->
-
-<br /><br />
-
-My own digital agency focused on web development, automation, business websites and custom software.
-
 </div>
 
 <br />
